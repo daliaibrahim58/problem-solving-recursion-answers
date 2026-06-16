@@ -1,0 +1,16 @@
+{
+  "files.associations": {
+    "valarray": "cpp",
+    "ostream": "cpp",
+    "iostream": "cpp",
+    "*.tcc": "cpp",
+    "forward_list": "cpp",
+    "list": "cpp",
+    "algorithm": "cpp",
+    "vector": "cpp",
+    "cmath": "cpp",
+    "map": "cpp",
+    "ratio": "cpp"
+  },
+  "C_Cpp.errorSquiggles": "disabled"
+}
